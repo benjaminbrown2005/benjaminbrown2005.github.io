@@ -122,7 +122,7 @@
     /* ── HERO ── */
     .hero {
       background: radial-gradient(ellipse at 50% 0%, rgba(10,108,143,0.08), transparent 65%);
-      max-width: 800px;
+      max-width: 1100px;
       margin: 0 auto;
       padding: 6rem 2rem 4rem;
       text-align: center;
@@ -141,7 +141,7 @@
     .hero p {
       font-size: 1.05rem;
       color: var(--muted);
-      max-width: 600px;
+      max-width: 860px;
       margin: 0 auto 1.5rem;
     }
 
@@ -164,9 +164,9 @@
 
     /* ── SECTION HEADERS ── */
     .section-header {
-      max-width: 900px;
+      max-width: 1400px;
       margin: 4rem auto 0;
-      padding: 3rem 2rem 0;
+      padding: 3rem 4rem 0;
       border-top: 2px solid var(--border);
     }
 
@@ -179,9 +179,10 @@
 
     /* ── PROJECT CARDS ── */
     .tab {
-      max-width: 900px;
+      max-width: 1400px;
       margin: 0 auto;
-      padding: 3rem 2rem;
+      padding: 3rem 4rem;
+      display: flow-root;
       border-bottom: 1px solid var(--border);
     }
 
@@ -197,13 +198,16 @@
 
     /* ── PROJECT IMAGES ── */
     .tab img {
-      width: 100%;
-      max-width: 560px;
+      float: right;
+      clear: right;
+      width: 38%;
+      max-width: 520px;
+      aspect-ratio: 4 / 3;
+      height: auto;
       object-fit: cover;
       border-radius: 4px;
       border: 1px solid var(--border);
-      display: block;
-      margin: 1.25rem 0;
+      margin: 0.25rem 0 1.25rem 3rem;
     }
 
     /* ── PROJECT LINKS ── */
@@ -231,12 +235,13 @@
 
     /* ── DIVIDER BETWEEN PROJECTS IN SAME COURSE ── */
     .project-divider {
+      clear: both;
       border: none;
       border-top: 1px dashed var(--border);
       margin: 3rem 0;
     }
     footer {
-    max-width: 900px;
+    max-width: 1400px;
     margin: 4rem auto 0;
     padding: 2rem;
     border-top: 2px solid var(--border);
