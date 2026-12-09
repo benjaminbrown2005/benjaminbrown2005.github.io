@@ -9,13 +9,17 @@
 
     /* ── DESIGN TOKENS ── */
     :root {
-      --bg:      #EEF2EA;
-      --bg2:     #DFE8D8;
-      --text:    #1A2E16;
-      --accent:  #2D5E24;
-      --muted:   #5F7858;
-      --border:  #A3BC96;
-      --nav-bg:  #1A2E16;
+      --bg:      #FFFFFF;
+      --bg2:     #F2F8FA;
+      --text:    #0B2433;
+      --accent:  #0A6C8F;
+      --muted:   #4F6F80;
+      --border:  #BFD6E0;
+      --nav-bg:  #011B2B;
+      --nav-text:   #E3EEF3;
+      --nav-accent: #4DD0E1;
+      --seafoam: #157A72;
+      --sand:    #946B22;
     }
 
     /* ── RESET & BASE ── */
@@ -40,7 +44,7 @@
       font-weight: bold;
       text-transform: uppercase;
       letter-spacing: 0.08em;
-      color: var(--muted);
+      color: var(--sand);
       margin-top: 1.5rem;
       margin-bottom: 0.5rem;
     }
@@ -66,27 +70,27 @@
     }
 
     nav > a {
-      color: var(--bg);
+      color: var(--nav-text);
       font-family: Georgia, serif;
       font-size: 0.9rem;
       letter-spacing: 0.05em;
       text-decoration: none;
     }
 
-    nav > a:hover { color: var(--border); text-decoration: none; }
+    nav > a:hover { color: var(--nav-accent); text-decoration: none; }
 
     /* ── DROPDOWN ── */
     .nav-item { position: relative; }
 
     .nav-item > a {
-      color: var(--bg);
+      color: var(--nav-text);
       font-family: Georgia, serif;
       font-size: 0.9rem;
       letter-spacing: 0.05em;
       text-decoration: none;
     }
 
-    .nav-item > a:hover { color: var(--border); text-decoration: none; }
+    .nav-item > a:hover { color: var(--nav-accent); text-decoration: none; }
 
     .dropdown {
       display: none;
@@ -105,18 +109,19 @@
       display: block;
       padding: 0.5rem 1.25rem;
       font-size: 0.85rem;
-      color: var(--border);
+      color: #A9C6D4;
       border-bottom: 1px solid rgba(255,255,255,0.06);
     }
 
     .dropdown a:hover {
-      background: rgba(255,255,255,0.07);
-      color: white;
+      background: rgba(77,208,225,0.10);
+      color: var(--nav-accent);
       text-decoration: none;
     }
 
     /* ── HERO ── */
     .hero {
+      background: radial-gradient(ellipse at 50% 0%, rgba(10,108,143,0.08), transparent 65%);
       max-width: 800px;
       margin: 0 auto;
       padding: 6rem 2rem 4rem;
@@ -128,7 +133,7 @@
       height: 200px;
       object-fit: cover;
       border-radius: 50%;
-      border: 4px solid var(--border);
+      border: 4px solid var(--nav-bg);
       margin: 1.5rem auto;
       display: block;
     }
@@ -153,7 +158,7 @@
 
     .hero a:hover {
       background: var(--accent);
-      color: white;
+      color: var(--bg);
       text-decoration: none;
     }
 
@@ -184,7 +189,7 @@
       font-size: 0.85rem;
       text-transform: uppercase;
       letter-spacing: 0.1em;
-      color: var(--muted);
+      color: var(--seafoam);
       margin-bottom: 0.25rem;
     }
 
@@ -220,7 +225,7 @@
 
     .project-links a:hover {
       background: var(--accent);
-      color: white;
+      color: var(--bg);
       text-decoration: none;
     }
 
@@ -288,10 +293,11 @@ footer a:hover {
   <div class="hero">
     <h1>Benjamin Brown</h1>
     <img src="headshot.jpg" alt="Ben Brown" />
-    <p>Aloha, I'm Ben, an engineering student at Harvey Mudd College with an emphasis in environmental analysis. I'm intereted in mechanical and mechatronics roles where I can desgin, build and test systems such as marine robotics, ocean sensors and wave engergy devices.</p>
+    <p>Aloha, I'm Ben, an engineering student at Harvey Mudd College with an emphasis in environmental analysis. I'm looking for Summer 2027 mechanical and mechatronics engineering internships, especially in ocean engineering, marine robotics and ocean renewable energy. I enjoy the whole process, from mechanical prototyping and circuit design to software and field testing.</p>
 
-    <p>I grew up on O'ahu, Hawai'i, where I spent a lot of time in and around the ocean. That's why I want to build hardware that works in the water, not just in a lab. From an autonomous surface vehicle at Dana Point Harbor to an underwater ROV, my favorite projects have combined mechanical design, electronics and code to better understand the environment.</p>
-    <p> In summer 2026, I interned at the <a href="https://www.bwsjobs.org/watership/" style="display:inline; padding:0; border:none; color:var(--accent);"target="_blank">Honolulu Board of Water Supply</a> where I learned about O'ahu's unique water system and gained hands-on field experience in water infrastructure. I finished with a self-directed capstone project analyzing the feasibility of a recycled water distribution system in Waimanalo. <a href="#BWS" style="display:inline; padding:0; border:none; color:var(--accent); text-decoration:underline;">Read more about it here</a>. </p>
+    <p>Growing up in Kailua, Hawai'i, I spent much of my time in and around the ocean, surfing and fishing from boats and kayaks. That connection is why I want to build hardware that works in the water, not just in a lab. From an autonomous surface vehicle at Dana Point Harbor to an underwater ROV, my favorite projects have combined mechanical design, electronics and code to better understand the environment.</p>
+
+    <p> In summer 2026, I interned at the <a href="https://www.bwsjobs.org/watership/" style="display:inline; padding:0; margin:0; border:none; font-size:inherit; color:var(--accent);"target="_blank">Honolulu Board of Water Supply</a>, where I learned about O'ahu's unique water system and gained hands-on field experience with water infrastructure. I finished with a self-directed capstone analyzing the feasibility of a recycled water distribution system in Waimanalo. <a href="#BWS" style="display:inline; padding:0; margin:0; border:none; font-size:inherit; color:var(--accent); text-decoration:underline;">Read more about it here</a>. </p>
     <a href="BenBrownCV.pdf" target="_blank">Download CV</a>
     <a href="#contact">Contact</a>
   </div>
